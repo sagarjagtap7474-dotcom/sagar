@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Cybersecurity professional portfolio - penetration testing, vulnerability assessment, and security consulting." />
+  
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  
+  <title>Alex Chen — Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">AC Security</a>
+      <button id="nav-toggle" aria-label="menu">&#9776;</button>
+      <nav id="nav" class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Cybersecurity Professional</h1>
+          <p>Penetration tester, vulnerability researcher, and security consultant. I help organizations identify and eliminate security risks through systematic testing and analysis.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="#projects">View my work</a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <svg class="avatar" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="avatar">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#e74c3c"/>
+                <stop offset="1" stop-color="#c0392b"/>
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="98" fill="url(#g)"/>
+            <g fill="#fff">
+              <circle cx="100" cy="80" r="30"/>
+              <rect x="50" y="120" width="100" height="40" rx="20"/>
+            </g>
+          </svg>
+          <div class="hero-meta">
+            <div>Security Expert</div>
+            <div>7+ Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid projects-grid">
+          <article class="card project">
+            <div class="project-media"></div>
+            <h3>Web Application Penetration Testing</h3>
+            <p>Comprehensive security assessment of a fintech platform. Identified 12 vulnerabilities including SQLi, CSRF, and XSS vectors with remediation roadmap.</p>
+            <a class="link" href="#">View case study</a>
+          </article>
+
+          <article class="card project">
+            <div class="project-media"></div>
+            <h3>Infrastructure Security Audit</h3>
+            <p>Network vulnerability assessment across 50+ servers. Conducted risk analysis and provided hardening recommendations for compliance with SOC 2.</p>
+            <a class="link" href="#">View report</a>
+          </article>
+
+          <article class="card project">
+            <div class="project-media"></div>
+            <h3>Red Team Simulation</h3>
+            <p>Advanced persistent threat simulation for enterprise client. Demonstrated social engineering attack vectors and tested incident response procedures.</p>
+            <a class="link" href="#">View summary</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Certifications & Credentials</h2>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-badge">OSCP</div>
+            <h3>Offensive Security Certified Professional</h3>
+            <p>Advanced penetration testing certification with hands-on lab experience and practical examination.</p>
+            <span class="cert-date">Valid until: Dec 2026</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-badge">CEH</div>
+            <h3>Certified Ethical Hacker</h3>
+            <p>Comprehensive cybersecurity credential covering reconnaissance, scanning, enumeration, and exploitation.</p>
+            <span class="cert-date">Valid until: Jun 2025</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-badge">GCIH</div>
+            <h3>GIAC Certified Incident Handler</h3>
+            <p>Specialized certification in incident response, forensics, and threat management procedures.</p>
+            <span class="cert-date">Valid until: Sep 2027</span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-badge">GSEC</div>
+            <h3>GIAC Security Essentials</h3>
+            <p>Foundation-level security certification covering core information security concepts and practices.</p>
+            <span class="cert-date">Valid until: Mar 2025</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p>I'm a dedicated cybersecurity professional with 7+ years of experience in penetration testing, vulnerability assessment, and security architecture. I'm passionate about identifying security gaps and helping organizations build resilient defense systems.</p>
+          <ul>
+            <li>Specialization: Penetration Testing & Vulnerability Management</li>
+            <li>Experience: Web apps, APIs, cloud infrastructure, network security</li>
+            <li>Interests: Exploit development, security research, threat intelligence</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Core Skills</h3>
+          <div class="skill-list">
+            <div class="skill">
+              <div class="skill-name">Penetration Testing</div>
+              <div class="skill-bar"><div style="width:95%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-name">Vulnerability Assessment</div>
+              <div class="skill-bar"><div style="width:90%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-name">Network Security</div>
+              <div class="skill-bar"><div style="width:88%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-name">Incident Response</div>
+              <div class="skill-bar"><div style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Security Research & Blog</h2>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-meta">
+              <span class="blog-category">Penetration Testing</span>
+              <span class="blog-date">Nov 15, 2024</span>
+            </div>
+            <h3><a href="#" class="blog-link">0-Day Vulnerability: The Hidden Cost of Outdated Systems</a></h3>
+            <p>An in-depth analysis of zero-day vulnerabilities and why timely patching is critical for enterprise security. Includes real-world case study and mitigation strategies.</p>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-meta">
+              <span class="blog-category">Threat Intelligence</span>
+              <span class="blog-date">Nov 8, 2024</span>
+            </div>
+            <h3><a href="#" class="blog-link">Decoding APT Attack Patterns: Q3 2024 Report</a></h3>
+            <p>Comprehensive threat intelligence report analyzing advanced persistent threat campaigns observed in the last quarter. Includes IOCs and recommended defensive measures.</p>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-meta">
+              <span class="blog-category">Cloud Security</span>
+              <span class="blog-date">Oct 28, 2024</span>
+            </div>
+            <h3><a href="#" class="blog-link">AWS Misconfiguration: Finding and Fixing Common Mistakes</a></h3>
+            <p>Guide to identifying and remediating common AWS configuration mistakes that lead to data exposure. Covers S3 buckets, security groups, and IAM policies.</p>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-meta">
+              <span class="blog-category">Web Security</span>
+              <span class="blog-date">Oct 15, 2024</span>
+            </div>
+            <h3><a href="#" class="blog-link">OWASP Top 10: 2024 Update and Implementation Guide</a></h3>
+            <p>Latest OWASP Top 10 vulnerabilities explained with practical examples and secure coding solutions for web developers and security teams.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Let's Work Together</h2>
+        <p>Have a security challenge? Let's discuss how I can help secure your infrastructure.</p>
+        <form class="contact-form" id="contact-form" action="javascript:void(0);">
+          <label>
+            <span>Name</span>
+            <input id="name" type="text" required aria-required="true" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input id="email" type="email" required aria-required="true" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea id="message" rows="5" required aria-required="true"></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn" type="submit">Send Message</button>
+            <div id="form-msg" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Alex Chen. All rights reserved.</div>
+      <div class="security-notice">Powered by secure practices • <a href="#privacy">Privacy Policy</a> • <a href="#security">Security Policy</a></div>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
